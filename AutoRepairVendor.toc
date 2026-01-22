@@ -1,0 +1,8 @@
+## Interface: 120000
+## Title: Auto Repair & Vendor
+## Notes: Automatically repairs gear and sells grey items at merchants
+## Author: Xerra
+## Version: 1.1
+## SavedVariables: AutoRepairVendorDB
+
+AutoRepairVendor.lua
